@@ -2,9 +2,9 @@
 
 # Hi, I'm Nathan Sekar 👋
 
-**Incoming CS @ Rutgers · Building AI products, evals, and companies**
+**Freshman at Rutgers · I build companies and like problems that don't come with a playbook**
 
-[![Email](https://img.shields.io/badge/nathan.tsekar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathan.tsekar@gmail.com)
+[![Email](https://img.shields.io/badge/nathan.t.sekar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathan.t.sekar@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-sekar-6534b5344/)
 [![GitHub](https://img.shields.io/badge/nathans3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathans3)
 
@@ -12,23 +12,23 @@
 
 ---
 
-Software developer, AI builder, and entrepreneur. I like shipping products people actually use — **document RAG, OCR, computer vision, and RL for LLMs** — and I care as much about **evals and grounding** as I do about the model itself.
+I'm an entrepreneur who actually likes the messy part: a problem with no obvious owner, a workflow that still lives in someone's head, a product that only works if you sit with the people using it. I build because I get restless if I'm not making something, and I keep going until the thing in front of me is simpler than when I found it.
 
-📩 **nathan.tsekar [at] gmail [dot] com** · feel free to reach out!
+📩 **nathan.t.sekar [at] gmail [dot] com** · feel free to reach out!
 
 ---
 
 ## 🔭 What I work on
 
-- **RAG & document AI:** OCR, retrieval, and page-level citations so answers stay grounded in source PDFs — the same stack behind ClinQuery and Addy's Chat with Your Docs.
-- **Evals & RL:** custom benchmarks, task sets, and PyTorch training loops to measure and improve model behavior instead of guessing.
-- **Agentic systems & MCP:** tool-calling, orchestration, and Model Context Protocol integrations for live workflows (including mortgage payment call support).
-- **Applied computer vision:** PyTorch / FastAI classifiers and exam-video analysis that flag what a human should review.
+- **Evals & RL:** figuring out whether a model is actually getting better — custom benchmarks, task sets, and PyTorch training loops instead of shipping on vibes.
+- **Agents & MCP:** tools and orchestration so software can do real work in a live workflow, not just chat about it.
+- **RAG & document AI:** OCR, retrieval, and page-level citations so answers stay tied to the original PDF — the same idea behind ClinQuery and Addy's Chat with Your Docs.
+- **Computer vision:** PyTorch classifiers and exam-video review that surface what a person should look at, not a verdict.
 
 ## 🚀 Currently
 
-- **Forward Deployed AI Engineer @ [Addy AI](https://addy.com):** building document-chat, OCR, citations, MCP, and RL evals for mortgage lenders. Promoted twice — Product & AI Intern → Intern Lead → full-time.
-- **Incoming freshman @ [Rutgers University](https://www.rutgers.edu)** (Fall 2026) · John P. Stevens High School, Class of 2026.
+- **Forward Deployed AI Engineer @ [Addy AI](https://addy.com):** document-chat, OCR, citations, MCP, and RL evals for mortgage lenders. Promoted twice — Product & AI Intern → Intern Lead → full-time.
+- **Freshman at [Rutgers University](https://www.rutgers.edu)** · John P. Stevens High School, Class of 2026.
 
 ## 💼 Experience highlights
 
@@ -47,9 +47,6 @@ Software developer, AI builder, and entrepreneur. I like shipping products peopl
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-</p>
-
-<p>
   <img src="https://img.shields.io/badge/RAG%20%26%20OCR-2E8B57?style=for-the-badge" alt="RAG and OCR" />
   <img src="https://img.shields.io/badge/Reinforcement%20Learning-7B68EE?style=for-the-badge" alt="Reinforcement Learning" />
   <img src="https://img.shields.io/badge/MCP-1F6FEB?style=for-the-badge" alt="MCP" />
@@ -63,4 +60,4 @@ Top 1% · International Stevens Trading Competition (1,000+ competitors) · PCEP
 
 ---
 
-*Off the keyboard: shipping products, entrepreneurship, and competitive trading.*
+*Off the keyboard: entrepreneurship, soccer, and public speaking — and building with whatever seems fun that day.*
