@@ -2,8 +2,6 @@
 
 # Hi, I'm Nathan Sekar 👋
 
-**Freshman at Rutgers · I build companies and like problems that don't come with a playbook**
-
 [![Email](https://img.shields.io/badge/nathan.t.sekar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathan.t.sekar@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-sekar-6534b5344/)
 [![GitHub](https://img.shields.io/badge/nathans3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nathans3)
@@ -12,7 +10,7 @@
 
 ---
 
-I'm an entrepreneur who actually likes the messy part: a problem with no obvious owner, a workflow that still lives in someone's head, a product that only works if you sit with the people using it. I build because I get restless if I'm not making something, and I keep going until the thing in front of me is simpler than when I found it.
+Software developer, AI builder, and entrepreneur. I like shipping products people actually use, and I enjoy working on whatever problem is in front of me — whether that's document AI, computer vision, evals, or agents.
 
 📩 **nathan.t.sekar [at] gmail [dot] com** · feel free to reach out!
 
