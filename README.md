@@ -10,7 +10,7 @@
 
 ---
 
-Software developer, AI builder, and entrepreneur. I like shipping products people actually use, and I enjoy working on whatever problem is in front of me — whether that's document AI, computer vision, evals, or agents.
+Software developer, AI builder, and entrepreneur. I like shipping products people actually use, and I enjoy working on whatever problem is in front of me — whether that's  creating models, computer vision, evals, or agents.
 
 📩 **nathan.t.sekar [at] gmail [dot] com** · feel free to reach out!
 
