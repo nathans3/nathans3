@@ -4,7 +4,6 @@
 
 [![Email](https://img.shields.io/badge/nathan.t.sekar@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nathan.t.sekar@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathan-sekar)
-[![Mortgage-Bench on arXiv](https://img.shields.io/badge/Mortgage--Bench-arXiv%202612.11965-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.11965)
 
 </div>
 
@@ -53,27 +52,28 @@ Software developer, AI builder, and entrepreneur. I like shipping products peopl
       <p>🏆 <b>Finalist</b>, Tech Start Competition<br><sub>Swift · JavaScript · macOS Vision</sub></p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/nathans3/Elpis">Elpis</a></h3>
+      <p>Self-service EB-1A green card petitions for researchers. Enter a few PubMed IDs and Elpis builds the full petition letter: every criterion argued, every quote checked against its source PDF, every exhibit numbered.</p>
+      <p>15 research agents gather evidence from PubMed, OpenAlex, and Scimago, and Claude drafts each section with a cited exhibit behind every claim. Exports a filing-ready PDF and Word letter.</p>
+      <p><sub>Next.js · TypeScript · Claude · Supabase · PubMed · OpenAlex</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/nathans3/VirtuSP">VirtuSP</a></h3>
       <p>Virtual standardized patients for healthcare education. Faculty author digital patient twins; students interview them by voice, review a progressive EHR, and get evidence-linked feedback on a 7-domain rubric.</p>
       <p>Evaluated on 48 test cases: 32 persona, 8 multi-turn, and 8 adversarial.</p>
       <p>🏆 <b>Top 3</b>, Rutgers Health Hack<br><sub>Node.js · AWS Bedrock · ElevenLabs · PostgreSQL · ECS/Fargate · Terraform</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://arxiv.org/abs/2612.11965">Mortgage-Bench</a></h3>
       <p>A benchmark for end-to-end mortgage loan processing agents: 150 synthetic cases across 5 loan programs and 3 difficulty levels, each scored on a weighted rubric with a 0.80 pass bar.</p>
       <p>📄 <a href="https://arxiv.org/abs/2612.11965">Paper</a> · <a href="https://addy.com/research/mortgage-bench">Addy AI Research</a><br><sub>First author · Addy AI</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/nathans3/ClinQuery">ClinQuery</a></h3>
-      <p>Chat with your PDFs and documents. Upload files, ask questions, and get grounded answers with page-level citations you can trace back to the original page.</p>
-      <p><sub>OCR · RAG · TypeScript · JavaScript</sub></p>
-    </td>
   </tr>
 </table>
 
-**Also on here:** [ai_proctor](https://github.com/nathans3/ai_proctor) (post-exam review of classroom footage; AI assists, teachers decide) · [MedLens](https://github.com/nathans3/MedLens) (hybrid search over PubMed for clinical evidence) · [calendar_ai](https://github.com/nathans3/calendar_ai) (syllabus to lesson plans with RAG) · [food-freshness-detector](https://github.com/nathans3/food-freshness-detector) (PyTorch produce classifier)
+**Also on here:** [ClinQuery](https://github.com/nathans3/ClinQuery) (chat with your PDFs, with page-level citations) · [ai_proctor](https://github.com/nathans3/ai_proctor) (post-exam review of classroom footage; AI assists, teachers decide) · [MedLens](https://github.com/nathans3/MedLens) (hybrid search over PubMed for clinical evidence) · [calendar_ai](https://github.com/nathans3/calendar_ai) (syllabus to lesson plans with RAG) · [food-freshness-detector](https://github.com/nathans3/food-freshness-detector) (PyTorch produce classifier)
 
 ## 🛠️ Tech
 
