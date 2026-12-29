@@ -20,7 +20,7 @@ Software developer, AI builder, and entrepreneur. I like shipping products peopl
 
 | | Role | Where | Focus |
 |:-:|---|---|---|
-| 🏦 | **Forward Deployed AI Engineer** | [Addy AI](https://addy.com) | RL, evals, document AI, and MCP for mortgage lenders |
+| 🧠 | **Engineering Intern** | July AI | AI infrastructure that turns human judgment into scalable products |
 | 🧪 | **Software Engineer** | Gormley Labs | Agents that run experiments in fully self-driving labs |
 | 🩺 | **Undergraduate Researcher** | [Columbia Data Science Institute](https://datascience.columbia.edu) | AI on large-scale healthcare data |
 | 🔬 | **Undergraduate Researcher** | Xie Lab, Duke University | Spatial proteomics models of tumor microenvironments |
@@ -37,7 +37,8 @@ Software developer, AI builder, and entrepreneur. I like shipping products peopl
 
 ## 💼 Experience highlights
 
-- **Addy AI** *(Oct 2025 to now)*: Promoted twice in under a year, from Product & AI Intern to Intern Lead to full-time Forward Deployed AI Engineer. Spearheading **reinforcement learning**, building RL environments that have drawn interest from Handshake AI and Micro1, and first-authored **Mortgage-Bench**. Led the end-to-end redesign of *Chat with Your Docs* with eval pipelines, dedicated test sets, and quality metrics. Built **inline citations** so lenders can trace every answer back to its source, and designed the architecture for Addy's **ChatGPT plugin on MCP**, including live mortgage-payment calls.
+- **July AI** *(Jan 2026 to now)*: Engineering Intern building the AI infrastructure and architecture that turns human judgment into scalable, AI-powered products.
+- **Addy AI** *(Oct 2025 to Jan 2027)*: Promoted twice in under a year, from Product & AI Intern to Intern Lead to full-time Forward Deployed AI Engineer. Spearheaded **reinforcement learning**, building RL environments that have drawn interest from Handshake AI and Micro1, and first-authored **Mortgage-Bench**. Led the end-to-end redesign of *Chat with Your Docs* with eval pipelines, dedicated test sets, and quality metrics. Built **inline citations** so lenders can trace every answer back to its source, and designed the architecture for Addy's **ChatGPT plugin on MCP**, including live mortgage-payment calls.
 - **Gormley Labs** *(Sept 2026 to now)*: Building toward the first fully self-driving labs. Built an **A2A delegation framework** where labs plug in their own agents and an orchestrator coordinates specialists nationwide across full experiments, which has drawn interest from the Astera Institute. Also built a more efficient **agentic tool harness** for multi-step experimental workflows, and the evals that measure agent accuracy, reliability, and safety.
 - **Saama Technologies** *(Summer 2025)*: Built AI tooling for pharmaceutical clients, including a Python collector that scrapes and unifies fragmented clinical-trial sources so teams stop cross-referencing by hand.
 
