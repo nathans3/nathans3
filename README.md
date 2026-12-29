@@ -84,10 +84,6 @@ Software developer, AI builder, and entrepreneur. I like shipping products peopl
 
 **AI/ML:** LLMs & agentic systems · RAG · LangChain · LangGraph · LangSmith · MCP · A2A · reinforcement learning · OCR · evals · computer vision
 
-## 🏆 Awards & certs
-
-**Finalist**, Tech Start Competition (OpenPath) · **Top 3**, Rutgers Health Hack (VirtuSP) · **Top 1%**, International Stevens Trading Competition (1,000+ competitors) · PCEP-30 & PCAP-31 Python · fast.ai Practical Deep Learning for Coders
-
 ---
 
 *Off the keyboard: entrepreneurship, soccer, and public speaking, and building with whatever seems fun that day.*
